@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <title>Biblioteca de respuestas Enel</title>
+  <link rel="stylesheet" href="taskpane.css?v=1.0.0">
+  <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+  <script defer src="taskpane.js?v=1.0.0"></script>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="app-header">
+      <div class="brand-mark" aria-hidden="true">E</div>
+      <div class="brand-copy">
+        <p class="eyebrow">COMPLEMENTO INDEPENDIENTE · WORD EN LA WEB</p>
+        <h1>Biblioteca de respuestas Enel</h1>
+        <p class="subtitle">Encuentra, guarda y copia párrafos o plantillas con un clic.</p>
+      </div>
+    </header>
+
+    <section id="officeNotice" class="notice" role="status" aria-live="polite">
+      Conectando con Word…
+    </section>
+
+    <section class="library-panel" aria-labelledby="libraryHeading">
+      <div class="section-heading">
+        <div>
+          <h2 id="libraryHeading">Tus bloques de respuesta</h2>
+          <p class="section-help">Esta biblioteca funciona por separado del complemento de etiquetas. No necesitas abrir ni preparar ese archivo.</p>
+        </div>
+      </div>
+
+      <div class="primary-actions">
+        <button id="loadDocumentButton" class="button button-primary" type="button" disabled>Cargar párrafos del documento</button>
+        <button id="captureSelectionButton" class="button button-secondary" type="button" disabled>Guardar selección de Word</button>
+        <button id="newBlockButton" class="button button-secondary" type="button">+ Crear plantilla</button>
+      </div>
+
+      <div class="utility-actions">
+        <button id="exportButton" class="button button-link" type="button">Exportar biblioteca</button>
+        <button id="importButton" class="button button-link" type="button">Importar biblioteca</button>
+        <input id="importFile" type="file" accept="application/json,.json" hidden>
+      </div>
+
+      <div class="search-area">
+        <label for="searchInput">Buscar por título o por cualquier palabra del contenido</label>
+        <input id="searchInput" type="search" autocomplete="off" placeholder="Ej. cobro excedente, meta individual, subsistencia…">
+      </div>
+
+      <div class="library-summary">
+        <span id="blockCount">0 bloques guardados</span>
+        <span id="documentCount">Documento no cargado</span>
+      </div>
+      <p id="libraryStatus" class="library-status" role="status" aria-live="polite">Crea una plantilla o carga los párrafos del documento de Word que contiene tus respuestas.</p>
+
+      <section id="editor" class="editor" hidden aria-labelledby="editorHeading">
+        <h3 id="editorHeading">Crear plantilla</h3>
+        <label for="titleInput">Título para identificar el bloque</label>
+        <input id="titleInput" type="text" maxlength="120" placeholder="Ej. Explicación del cobro por consumo excedente">
+        <label for="contentInput">Contenido que se copiará</label>
+        <textarea id="contentInput" rows="7" placeholder="Escribe aquí el párrafo o captura primero una selección en Word…"></textarea>
+        <div class="editor-actions">
+          <button id="saveButton" class="button button-primary" type="button">Guardar bloque</button>
+          <button id="cancelButton" class="button button-secondary" type="button">Cancelar</button>
+        </div>
+      </section>
+
+      <div id="blocksList" class="blocks-list" aria-live="polite"></div>
+      <p class="privacy-note"><strong>Almacenamiento:</strong> los bloques guardados se conservan en este navegador. Puedes exportarlos e importarlos en otro navegador o equipo. No se envían a un servidor.</p>
+    </section>
+
+    <footer>
+      <p>Diseñado para Word en la web (Microsoft 365). El complemento lee los párrafos del documento abierto y selecciona el párrafo de origen cuando está disponible.</p>
+      <p class="version">Biblioteca de respuestas Enel · v1.0.0</p>
+    </footer>
+  </main>
+</body>
+</html>
