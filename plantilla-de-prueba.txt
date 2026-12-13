@@ -1,0 +1,22 @@
+Respetado(a) señor(a) {{NOMBRE_CLIENTE}}
+
+En atención al caso {{NUMERO_CASO}}, correspondiente al suministro {{SUMINISTRO}}, nos permitimos informar:
+
+Periodo facturado: {{PERIODO_FACTURADO}}
+Meta de consumo: {{META_CONSUMO}}
+Consumo registrado: {{CONSUMO_REGISTRADO}}
+
+Petición del cliente:
+{{PETICION_CLIENTE}}
+
+Análisis del caso:
+{{ANALISIS_CASO}}
+
+
+Observaciones internas:
+{{OBSERVACIONES_INTERNAS}}
+
+Remisión de respuesta:
+{{REMISION_RESPUESTA}}
+
+Fecha del caso: {{FECHA_CASO}}

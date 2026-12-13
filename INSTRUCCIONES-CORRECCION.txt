@@ -1,0 +1,23 @@
+ASISTENTE ENEL PARA WORD - VERSION 0.5
+
+ACTUALIZAR EL COMPLEMENTO YA INSTALADO
+1) Descomprime este paquete.
+2) En GitHub, abre el repositorio asistente-word-enel.
+3) Sube y reemplaza en la RAIZ: index.html, taskpane.js, taskpane.css y README.md.
+4) Sube también la carpeta completa assets, conservando assets/icon-32.png y assets/icon-80.png.
+5) Pulsa Commit changes y espera a que GitHub Pages publique.
+6) Comprueba que https://diegoleon-bit.github.io/asistente-word-enel/ abra la versión 0.5.
+7) Cierra y vuelve a abrir el panel en Word. No es necesario cargar otro manifiesto si ya tienes instalado el complemento con esta misma dirección.
+
+BOTONES DE LIMPIEZA Y REINICIO
+- "Limpiar formulario" aparece arriba. Borra los valores de los campos preestablecidos y personalizados, pero no modifica el documento ni elimina la configuración de las etiquetas.
+- "Reiniciar documento" permanece en la sección de acciones. Queda habilitado al conectar con Word y, cuando existe una copia temporal, restaura el cuerpo del documento y también borra los valores del formulario.
+- El complemento guarda temporalmente en memoria una copia del cuerpo del documento anterior a la primera aplicación.
+- Al pulsarlo, restaura el cuerpo y su formato, y borra todos los valores del formulario. No solicita confirmación. Se perderán las ediciones hechas en el cuerpo después de aplicar las etiquetas.
+- Si no existe una copia temporal, el botón limpia los campos del formulario sin modificar el documento. La copia temporal se elimina al cerrar o recargar el panel. Por privacidad, no se guarda el contenido del documento en localStorage.
+- Todos los campos del formulario son de una sola línea. Se eliminó el campo Respuesta de fondo.
+- Los valores para las etiquetas personalizadas aparecen en la parte superior, junto a los campos preestablecidos, y muestran el nombre exacto de la etiqueta para identificarlos. La zona inferior se utiliza para editar el nombre y la etiqueta.
+- Si el documento contiene contenido vinculado o externo no compatible con insertOoxml, Word puede rechazar la restauración.
+
+MANIFIESTO
+Los archivos manifest-asistente-enel-diegoleon.xml y manifest-template.xml se incluyen solo como referencia para una instalación nueva. No cargues el ZIP ni manifest-template.xml para actualizar una instalación que ya funciona.
